@@ -86,3 +86,19 @@ Thumbs.db
 # Local environment variables
 .env
 .env.*
+!.env.example
+
+# Virtual environments
+.venv/
+venv/
+
+# Ruff
+.ruff_cache/
+
+# Claude Code personal settings
+.claude/settings.local.json
+
+/graphify-out 
+# Frontend
+node_modules/
+frontend/dist/
